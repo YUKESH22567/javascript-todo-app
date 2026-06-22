@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>📋 Todo</h1>
+      <div class="header-actions">
+        <span class="task-count" id="taskCount">0 tasks</span>
+        <button id="darkModeToggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+      </div>
+    </header>
+
+    <form id="taskForm" class="task-form">
+      <div class="input-row">
+        <input type="text" id="taskInput" placeholder="What needs to be done?" required autofocus>
+        <input type="date" id="dueDateInput">
+        <button type="submit" id="addBtn">Add</button>
+      </div>
+    </form>
+
+    <div class="toolbar">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <div class="search-group">
+        <input type="text" id="searchInput" placeholder="Search tasks...">
+      </div>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <footer class="footer">
+      <button id="clearCompleted" class="clear-btn">Clear completed</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
